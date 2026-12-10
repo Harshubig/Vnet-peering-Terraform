@@ -5,7 +5,7 @@
 crash.log
 
 # Terraform variables
-*.tfvars
+
 
 # Sensitive files
 *.pem
